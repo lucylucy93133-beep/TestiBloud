@@ -1,0 +1,7 @@
+# Security Awareness Training Simulation
+# This site is for educational purposes only
+User-agent: *
+Disallow: /
+
+# Prevent all search engine indexing
+Disallow: /

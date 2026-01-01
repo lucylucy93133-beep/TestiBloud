@@ -1,0 +1,5 @@
+Contact: security@training-program.example
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://example.com/.well-known/security.txt
+Policy: This is an educational security awareness training simulation. All data collected is fake and used solely for training purposes.
